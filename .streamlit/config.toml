@@ -1,0 +1,11 @@
+# Dark theme that matches the dashboard CSS, so Streamlit's own widgets
+# (chat messages, tables, chat input) are readable on the dark background.
+[theme]
+base = "dark"
+primaryColor = "#42c8d5"
+backgroundColor = "#0b1118"
+secondaryBackgroundColor = "#121e29"
+textColor = "#e5edf5"
+
+[browser]
+gatherUsageStats = false

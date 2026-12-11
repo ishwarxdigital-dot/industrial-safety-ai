@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.idea/
+*.db
+*.sqlite
+*.sqlite3
+
+# live runtime files
+live_state.json
+live_state.json.tmp
+live_frame.jpg
+# model weights: the PPE model (models/ppe.pt, a few MB) IS committed so a fresh clone works
+!models/ppe.pt
+!models/.gitkeep

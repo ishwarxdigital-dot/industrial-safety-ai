@@ -1,0 +1,12 @@
+# dashboard + database + copilot
+streamlit>=1.37
+pandas>=2.0
+plotly>=5.20
+python-dotenv>=1.0
+google-genai>=1.0
+
+# live sensors + camera (run_live.py)
+pyserial>=3.5
+opencv-python>=4.9
+ultralytics>=8.3
+numpy>=1.26
